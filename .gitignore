@@ -1,0 +1,35 @@
+# ===============================
+# Unity Generated Files
+# ===============================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Uu]serSettings/
+/*.unitypackage
+
+# ===============================
+# Visual Studio / Visual Studio Code / Rider Project Files
+# ===============================
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+
+# ===============================
+# JetBrains Rider Specific Files
+# ===============================
+.idea/
+.fleet/
+*.sln.DotSettings.user
+*.sln.DotSettings
